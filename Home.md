@@ -4,6 +4,7 @@
 ## 1、必要更新操作(Debian/Ubuntu)
 ```bash
 apt update -y && apt install -y curl socat wget
+```
 注意：如果是centos系统，则运行yum update -y && yum install -y curl socat wget
 
 ## 2、安装S-UI
