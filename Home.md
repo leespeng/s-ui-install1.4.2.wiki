@@ -10,10 +10,9 @@ apt update -y && apt install -y curl socat wget
 ## 2、安装S-UI
 ```
 bash <(curl -s https://raw.githubusercontent.com/leespeng/s-ui-install1.4.2/main/install.sh)
-
+```
 ## 3、挑选SNI伪装域名（任选一个）
 ```
-
 如发现节点不能使用，或延迟显示-1，以下域名请随机挑选用于SNI，直到正常使用即可，或者直接照抄视频中一模一样的域名填写，确保可用
 aws.com
 bing.com
@@ -36,6 +35,6 @@ gray.video-player.arcpublishing.com
 azure.microsoft.com
 beacon.gtv-pub.com
 amd.com
-
+```
 ## 4、开启BBR
 ```
