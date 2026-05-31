@@ -13,28 +13,11 @@ bash <(curl -s https://raw.githubusercontent.com/leespeng/s-ui-install1.4.2/main
 ```
 ## 3、挑选SNI伪装域名（任选一个）
 ```
-如发现节点不能使用，或延迟显示-1，以下域名请随机挑选用于SNI，直到正常使用即可，或者直接照抄视频中一模一样的域名填写，确保可用
-aws.com
-bing.com
-snap.licdn.com
-devblogs.microsoft.com
-cdn.bizibly.com
-www.apple.com
-ts1.tc.mm.bing.net
-fpinit.itunes.apple.com
-go.microsoft.com
-catalog.gamepass.com
-gray-config-prod.api.arc-cdn.net
-apps.mzstatic.com
-tag.demandbase.com
-r.bing.com
-tag-logger.demandbase.com
-cdn-dynmedia-1.microsoft.com
-services.digitaleast.mobi
-gray.video-player.arcpublishing.com
-azure.microsoft.com
-beacon.gtv-pub.com
-amd.com
+### 🎲 一键随机挑选 SNI 伪装域名（不重复）
+你可以直接运行下面的脚本，它会从 80 个稳定域名里**随机选出 10 个**，下次运行会从剩下的 70 个里再选 10 个，以此类推，直到全部选完再自动重置。
+
+```bash
+bash <(curl -Ls https://raw.githubusercontent.com/leespeng/s-ui-install1.4.2/main/random-sni.sh)
 ```
 ## 4、开启BBR
 ```
