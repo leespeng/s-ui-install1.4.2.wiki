@@ -21,3 +21,10 @@ bash <(curl -Ls https://raw.githubusercontent.com/leespeng/s-ui-install1.4.2/mai
 ```
 ## 4、开启BBR
 ```
+安装完成后，输入 s-ui 就能看到管理面板，如下图片所示，可以重新查看面板信息
+<img width="961" height="674" alt="1" src="https://github.com/user-attachments/assets/4508b0f3-14da-43d1-9360-e43e592ec01e" />
+重新获取SUI后台访问地址，可输入s-ui运行，再次输入10运行，查看面板参数来确定面板后台地址、管理员登录信息：
+<img width="501" height="348" alt="2" src="https://github.com/user-attachments/assets/f73a76c9-8ad9-4aa5-bf11-ef532a9f9a9a" />
+输入s-ui运行，输入18运行，输入1运行，开启BBR加速，显著提升速度
+<img width="507" height="138" alt="3" src="https://github.com/user-attachments/assets/c6a85584-a194-440b-9e27-be6cf52a3254" />
+
