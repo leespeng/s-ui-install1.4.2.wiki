@@ -14,7 +14,7 @@ bash <(curl -s https://raw.githubusercontent.com/leespeng/s-ui-install1.4.2/main
 ## 3、挑选SNI伪装域名（任选一个）
 
 ### 🎲 一键随机挑选 SNI 伪装域名（不重复）
-你可以直接运行下面的脚本，它会从 100 个稳定域名里**随机选出 10 个**，下次运行会从剩下的 70 个里再选 10 个，以此类推，直到全部选完再自动重置。
+你可以直接运行下面的脚本，它会从 200 个稳定域名里**随机选出 10 个**，下次运行会从剩下的里面再选 10 个，以此类推，直到全部选完再自动重置。
 
 ```bash
 bash <(curl -Ls https://raw.githubusercontent.com/leespeng/s-ui-install1.4.2/main/random-sni.sh)
