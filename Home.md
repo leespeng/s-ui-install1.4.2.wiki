@@ -20,7 +20,6 @@ bash <(curl -s https://raw.githubusercontent.com/leespeng/s-ui-install1.4.2/main
 bash <(curl -Ls https://raw.githubusercontent.com/leespeng/s-ui-install1.4.2/main/random-sni.sh)
 ```
 ## 4、开启BBR
+### 输入s-ui运行，输入20运行，输入1运行，开启BBR加速，显著提升速度
 ```
-输入s-ui运行，输入20运行，输入1运行，开启BBR加速，显著提升速度
-
 
