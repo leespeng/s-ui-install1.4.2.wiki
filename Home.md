@@ -20,6 +20,16 @@ bash <(curl -s https://raw.githubusercontent.com/leespeng/s-ui-install1.4.2/main
 bash <(curl -Ls https://raw.githubusercontent.com/leespeng/s-ui-install1.4.2/main/random-sni.sh)
 ```
 ## 4、开启BBR
-### 输入s-ui运行，输入18运行，输入1运行，开启BBR加速，显著提升速度
+输入s-ui运行，输入18运行，输入1运行，开启BBR加速，显著提升速度
+## 5、给VPS套上Cloudflare WARP
 ```
-
+bash <(curl -fsSL https://git.io/warp.sh)
+```
+```
+bash <(curl -fsSL git.io/warp.sh) wg4
+```
+## 6、验证状态
+安装完成后，输入以下命令查看 WARP 是否正在运行：
+```
+bash <(curl -fsSL git.io/warp.sh) status
+```
